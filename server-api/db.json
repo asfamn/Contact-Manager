@@ -1,0 +1,30 @@
+{
+  "contacts": [
+    {
+      "id": "SEuAfl_uetA",
+      "name": "Robert",
+      "email": "robert@gmail.com"
+    },
+    {
+      "id": "xoAEVN1QYHw",
+      "name": "Jojo",
+      "email": "jjba@gmail.com"
+    },
+    {
+      "id": "ir8POdjWybE",
+      "name": "Huston",
+      "email": "huston@gmail.com"
+    },
+    {
+      "id": "5jMYeLl-foc",
+      "name": "Jarad Higgins",
+      "email": "jarad@outlook.com"
+    },
+    {
+      "id": "TMJ5-Ie_oWg",
+      "name": "antonelli",
+      "email": "antonelli@outlook.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
